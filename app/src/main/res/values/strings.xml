@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Online Store</string>
+    <string name="your_style_will_tell_about_you">YOUR STYLE\nWILL TELL\nABOUT YOU</string>
+    <string name="let_s_start">Let\'s Start</string>
+    <string name="already_have_an_account_sign_in">Already have an account | <font color = "#753be5"> SignIn </font> </string>
+    <string name="hey_alex">Hey, Alex</string>
+    <string name="good_morning">Good Morning!</string>
+    <string name="cat_footwear">Footwear</string>
+    <string name="title">title</string>
+    <string name="popular">Popular</string>
+</resources>

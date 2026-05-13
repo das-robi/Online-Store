@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.imageview.ShapeableImageView
+
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:scaleType="centerCrop"
+    android:id="@+id/imgBanner"
+    app:shapeAppearanceOverlay="@style/circleImageView">
+
+</com.google.android.material.imageview.ShapeableImageView>
+
+<!--<ImageView-->
+<!--    android:id="@+id/imgBanner"-->
+<!--    android:layout_width="match_parent"-->
+<!--    android:layout_height="match_parent"-->
+<!--    android:scaleType="centerCrop"-->
+<!--    xmlns:android="http://schemas.android.com/apk/res/android" />-->

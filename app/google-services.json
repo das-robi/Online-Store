@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "884208188465",
+    "project_id": "online-store-b52f9",
+    "storage_bucket": "online-store-b52f9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:884208188465:android:34b280f8d9262ed6b7a910",
+        "android_client_info": {
+          "package_name": "com.devrobin.onlinestore"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB05ZOLQjsFDtIhX_vBRDBmO5Z_T-BwtS4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
