@@ -93,10 +93,10 @@
         android:layout_width="20dp"
         android:layout_height="20dp"
         android:layout_marginEnd="8dp"
+        android:src="@drawable/star"
         app:layout_constraintBottom_toBottomOf="@+id/newPrice"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintTop_toTopOf="@+id/newPrice"
-        app:layout_constraintVertical_bias="0.666"
-        android:src="@color/red"/>
+        app:layout_constraintVertical_bias="0.666" />
 
 </androidx.constraintlayout.widget.ConstraintLayout>

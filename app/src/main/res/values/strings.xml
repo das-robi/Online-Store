@@ -8,4 +8,8 @@
     <string name="cat_footwear">Footwear</string>
     <string name="title">title</string>
     <string name="popular">Popular</string>
+    <string name="home">Home</string>
+    <string name="favorite">Favorite</string>
+    <string name="cart">Cart</string>
+    <string name="profile">Profile</string>
 </resources>

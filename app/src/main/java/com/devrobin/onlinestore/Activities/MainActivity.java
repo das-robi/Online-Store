@@ -19,8 +19,10 @@ import com.devrobin.onlinestore.Adapters.PopularItemAdapter;
 import com.devrobin.onlinestore.Model.BannerModel;
 import com.devrobin.onlinestore.Model.CategoryModel;
 import com.devrobin.onlinestore.Model.PopularItemModel;
+import com.devrobin.onlinestore.R;
 import com.devrobin.onlinestore.ViewModel.MainViewModel;
 import com.devrobin.onlinestore.databinding.ActivityMainBinding;
+import com.ismaeldivita.chipnavigation.ChipNavigationBar;
 
 import java.util.ArrayList;
 
@@ -46,6 +48,7 @@ public class MainActivity extends AppCompatActivity {
         initCategories();
         initBanners();
         initPopularItems();
+        initBottomNavigation();
     }
 
     private void initCategories() {
@@ -130,6 +133,22 @@ public class MainActivity extends AppCompatActivity {
                 }
 
                 mainViewModel.loadPopularItems();
+            }
+        });
+
+    }
+
+    public void initBottomNavigation(){
+
+        mainBinding.bottomNav.setItemSelected(R.id.home, true);
+        mainBinding.bottomNav.setOnItemSelectedListener(new ChipNavigationBar.OnItemSelectedListener() {
+            @Override
+            public void onItemSelected(int i) {
+
+                if (i == R.id.home){
+
+                }
+
             }
         });
 
