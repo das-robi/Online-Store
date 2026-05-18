@@ -9,4 +9,6 @@
     <color name="gray">#808080</color>
     <color name="light_gray">#EAEAEA</color>
     <color name="red">#ff0808</color>
+    <color name="purple">#5E35B1</color>
+    <color name="dark">#212121</color>
 </resources>
